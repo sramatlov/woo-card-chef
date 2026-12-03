@@ -1605,7 +1605,7 @@ class WC_Product_Card_Elementor_Widget extends \Elementor\Widget_Base {
 	}
 
 	/**
-	 * Style tab: discount badge appearance.
+	 * Style tab: discount badge and Nieuw badge appearance.
 	 *
 	 * @since 1.0.0
 	 * @return void
@@ -1683,6 +1683,43 @@ class WC_Product_Card_Elementor_Widget extends \Elementor\Widget_Base {
 				'name'     => 'badge_typography',
 				'label'    => esc_html__( 'Typography', 'woo-card-chef' ),
 				'selector' => '{{WRAPPER}} .wc-card__badge:not(.wc-card__badge--pfas):not(.wc-card__badge--nieuw)',
+			)
+		);
+
+		$this->end_controls_section();
+
+		$this->start_controls_section(
+			'section_badge_nieuw_style',
+			array(
+				'label'     => esc_html__( 'Nieuw Badge Style', 'woo-card-chef' ),
+				'tab'       => \Elementor\Controls_Manager::TAB_STYLE,
+				'condition' => array(
+					'show_badge_nieuw' => 'yes',
+				),
+			)
+		);
+
+		$this->add_control(
+			'badge_nieuw_bg_color',
+			array(
+				'label'     => esc_html__( 'Background', 'woo-card-chef' ),
+				'type'      => \Elementor\Controls_Manager::COLOR,
+				'default'   => '#333232',
+				'selectors' => array(
+					'{{WRAPPER}} .wc-card__badge.wc-card__badge--nieuw' => 'background-color: {{VALUE}};',
+				),
+			)
+		);
+
+		$this->add_control(
+			'badge_nieuw_text_color',
+			array(
+				'label'     => esc_html__( 'Text', 'woo-card-chef' ),
+				'type'      => \Elementor\Controls_Manager::COLOR,
+				'default'   => '#ffffff',
+				'selectors' => array(
+					'{{WRAPPER}} .wc-card__badge.wc-card__badge--nieuw' => 'color: {{VALUE}};',
+				),
 			)
 		);
 

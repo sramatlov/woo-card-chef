@@ -80,9 +80,10 @@
 	color: #fff;
 }
 
-/* Nieuw badge — Bourgini red, matches .wc-card__badge--nieuw */
+/* Nieuw badge — anthracite, matches .wc-card__badge--nieuw. Not red, so a new
+ * product is not read as a promotion (red is reserved for sale prices and actions). */
 .wcpce-gallery__badge--nieuw {
-	background: #B4211C;
+	background: #333232;
 	color: #fff;
 }
 

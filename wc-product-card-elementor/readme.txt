@@ -4,7 +4,7 @@ Tags: woocommerce, elementor, product card, archive, category, lipscore, acf
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.10.0
+Stable tag: 2.11.0-rc.1
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce, elementor
@@ -141,6 +141,11 @@ Check the "Minimum discount percentage" setting in the Discount Badge controls. 
 Yes. The plugin is generic and only its defaults are tuned to a specific brand palette. Install it on any shop and override colors via the Elementor controls.
 
 == Changelog ==
+
+= 2.11.0-rc.1 =
+* Change the default Nieuw badge colour from Bourgini red (#B4211C) to anthracite (#333232) on product cards and in the PDP Gallery badgebar, so a new product is no longer read as a promotion. Red stays reserved for sale prices and actions.
+* Add Nieuw badge background and text colour controls (`badge_nieuw_bg_color`, `badge_nieuw_text_color`) to Product Card Grid, Upsells, Cross-sells / Related and Product Gallery. They only target the Nieuw badge; discount, PFAS-vrij, stock and reusable labels are unaffected.
+* Run Elementor Tools > Regenerate CSS & Data after installing, so saved templates pick up the new control defaults.
 
 = 2.10.0 =
 * Release administrator-only REST management for reusable labels, label settings, product assignments and all eleven plugin-owned ACF fields under wcpce/v1. Keep taxonomy/ACF data private and preserve frontend rendering.

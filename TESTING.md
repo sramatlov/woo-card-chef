@@ -2,6 +2,12 @@
 
 Woo Card Chef heeft nog geen PHPUnit-, browser- of visual-regression-suite. De repository automatiseert wel PHP-syntax, securitysniffs, PHP-compatibiliteit, dependency-audit, WordPress Plugin Check, metadata en ZIP-validatie. Iedere gedragswijziging vereist daarnaast gerichte widgettests en een staging smoke test.
 
+## 2026-12-03 — Nieuw badge colour candidate 2.11.0-rc.1
+
+Local PHP 8.3.32: the four changed widget files lint; WordPress security sniffs and PHP 7.4+ compatibility checks pass (27 files); Composer strict validation and locked audit pass; the label-layout, category-exclusion and REST contract regressions pass (131 assertions); metadata validation and the canonical ZIP build pass.
+
+Pending staging acceptance after installing the ZIP and running Regenerate CSS & Data: Nieuw badge is anthracite with white text on Product Card Grid (archive templates, homepage), Upsells, Related and the PDP Gallery badgebar; the new controls appear only when Nieuw is enabled and change only the Nieuw badge; discount badge stays green, PFAS-vrij, stock and reusable labels unchanged; desktop and mobile; Elementor editor preview.
+
 ## 2026-10-21 — Private REST candidate 2.10.0-rc.1
 
 Local PHP 8.3.32 checks pass: all 27 plugin PHP files and the new test script lint; Composer strict validation and locked audit, WordPress security sniffs and PHP 7.4+ compatibility checks pass. The existing product-label and category-exclusion regressions pass. The private REST contract suite passes 130 assertions using captured real plugin ACF definitions and explicit WordPress/ACF persistence doubles; the workflow runs it in the PHP 7.4/8.3 matrix.

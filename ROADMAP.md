@@ -1,5 +1,9 @@
 # Roadmap - Woo Card Chef
 
+## Candidate: 2.11.0-rc.1 — Nieuw badge colour
+
+The Nieuw badge defaults to anthracite (#333232) instead of Bourgini red, and gets background/text colour controls in Product Card Grid, Upsells, Related and Gallery. Awaiting staging acceptance; see TESTING.md.
+
 ## Current release: 2.10.0 — private REST management
 
 Promoted from staging-tested 2.10.0-rc.2 with maintainer approval on 21 October 2026. Targeted REST/native product-editor tests and 32 external-agent HTTP checks passed; see TESTING.md for evidence and scope limits. Only version and documentation change during promotion; site installation remains maintainer-operated.
