@@ -138,7 +138,7 @@
 | Badge | Position | Color | CSS class | Source |
 |---|---|---|---|---|
 | Korting | Linksboven | #3EC26D | `.wc-card__badge` | WC sale price |
-| Nieuw | Linksboven | #B4211C | `.wc-card__badge--nieuw` | ACF `badge_nieuw` |
+| Nieuw | Linksboven | #333232 (since 2.11.0; widget control `badge_nieuw_bg_color`) | `.wc-card__badge--nieuw` | ACF `badge_nieuw` |
 | PFAS-vrij | Linksonder | #57664d | `.wc-card__badge--pfas` | ACF `badge_pfas_vrij` |
 | Niet meer leverbaar | Gecentreerd | rgba(0,0,0,0.6) | `.wc-card__niet-leverbaar-overlay` | ACF `badge_niet_leverbaar` |
 | Tijdelijk uitverkocht | Rechtsonder | rgba(0,0,0,0.62) | `.wc-card__stock-label` | WC stock status |
@@ -148,7 +148,7 @@
 | Badge | CSS class | Notes |
 |---|---|---|
 | Korting | `.wcpce-gallery__badge--discount` | Suppressed by niet_leverbaar |
-| Nieuw | `.wcpce-gallery__badge--nieuw` | Suppressed by niet_leverbaar |
+| Nieuw | `.wcpce-gallery__badge--nieuw` | Suppressed by niet_leverbaar; #333232 by default, widget control `badge_nieuw_bg_color` |
 | PFAS-vrij | `.wcpce-gallery__badge--pfas` | Not suppressed; includes leaf SVG |
 
 ## Third-party plugins

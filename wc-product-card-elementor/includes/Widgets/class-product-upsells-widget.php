@@ -1190,6 +1190,33 @@ class WCPCE_Product_Upsells_Widget extends \Elementor\Widget_Base {
 		);
 
 		$this->add_control(
+			'badge_nieuw_bg_color',
+			array(
+				'label'     => esc_html__( 'Nieuw badge background', 'woo-card-chef' ),
+				'type'      => \Elementor\Controls_Manager::COLOR,
+				'default'   => '#333232',
+				'selectors' => array(
+					'{{WRAPPER}} .wc-card__badge.wc-card__badge--nieuw' => 'background-color: {{VALUE}};',
+				),
+				'condition' => array( 'show_badge_nieuw' => 'yes' ),
+				'separator' => 'before',
+			)
+		);
+
+		$this->add_control(
+			'badge_nieuw_text_color',
+			array(
+				'label'     => esc_html__( 'Nieuw badge text', 'woo-card-chef' ),
+				'type'      => \Elementor\Controls_Manager::COLOR,
+				'default'   => '#ffffff',
+				'selectors' => array(
+					'{{WRAPPER}} .wc-card__badge.wc-card__badge--nieuw' => 'color: {{VALUE}};',
+				),
+				'condition' => array( 'show_badge_nieuw' => 'yes' ),
+			)
+		);
+
+		$this->add_control(
 			'out_of_stock_label_bg',
 			array(
 				'label'     => esc_html__( 'Out-of-stock background', 'woo-card-chef' ),

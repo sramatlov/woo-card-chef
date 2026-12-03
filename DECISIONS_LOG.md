@@ -1,5 +1,12 @@
 # Decisions Log — Woo Card Chef
 
+## v2.11.0 Nieuw Badge Colour Decision
+
+### Decision: Nieuw badge is anthracite, with a per-widget colour control
+**Chose:** Default the Nieuw badge to anthracite #333232 (Bourgini text colour, white text 12:1) on cards and in the Gallery badgebar, and add `badge_nieuw_bg_color` / `badge_nieuw_text_color` controls to the four widgets that render it.
+**Rejected:** Keeping Bourgini red; green (reserved for discount and PFAS-vrij); a site-wide CSS override outside the plugin.
+**Why:** Red is the colour of sale prices and promotional labels, so a red Nieuw badge read as a promotion. Anthracite is neutral, stays legible on product photos and does not compete with red or green. The control keeps the colour adjustable in Elementor without code; the CSS fallback carries the same value so output is correct before Elementor CSS is regenerated. Supersedes the colour part of "Keep Nieuw unchanged" (v2.7.1); behaviour and priority are unchanged.
+
 ## v2.7.1 Reusable Product Labels Decisions
 
 ### Decision: Private product taxonomy instead of new ACF flags

@@ -633,6 +633,33 @@ class WCPCE_Product_Gallery_Widget extends \Elementor\Widget_Base {
 			)
 		);
 
+		$this->add_control(
+			'badge_nieuw_bg_color',
+			array(
+				'label'     => esc_html__( 'Nieuw badge background', 'woo-card-chef' ),
+				'type'      => \Elementor\Controls_Manager::COLOR,
+				'default'   => '#333232',
+				'selectors' => array(
+					'{{WRAPPER}} .wcpce-gallery__badge.wcpce-gallery__badge--nieuw' => 'background-color: {{VALUE}};',
+				),
+				'condition' => array( 'show_badge_nieuw' => 'yes' ),
+				'separator' => 'before',
+			)
+		);
+
+		$this->add_control(
+			'badge_nieuw_text_color',
+			array(
+				'label'     => esc_html__( 'Nieuw badge text', 'woo-card-chef' ),
+				'type'      => \Elementor\Controls_Manager::COLOR,
+				'default'   => '#ffffff',
+				'selectors' => array(
+					'{{WRAPPER}} .wcpce-gallery__badge.wcpce-gallery__badge--nieuw' => 'color: {{VALUE}};',
+				),
+				'condition' => array( 'show_badge_nieuw' => 'yes' ),
+			)
+		);
+
 		$this->end_controls_section();
 
 		// Play button style.

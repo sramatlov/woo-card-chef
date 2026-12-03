@@ -251,10 +251,12 @@ ul.products.wc-card-grid {
 	line-height: 1.2;
 }
 
-/* "Nieuw" badge — same position as discount badge (top-left) but Bourgini red.
+/* "Nieuw" badge — same position as discount badge (top-left), anthracite.
+   Not red, so a new product is not read as a promotion (red is reserved for
+   sale prices and actions). Overridable per widget via badge_nieuw_bg_color.
    Only shows when no discount badge is active (priority logic in template). */
 .wc-card__badge--nieuw {
-	background: #B4211C;
+	background: #333232;
 }
 
 /* PFAS-vrij badge — bottom-left, muted green with leaf icon.
